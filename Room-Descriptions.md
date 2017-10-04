@@ -3,6 +3,9 @@
 ## Aronson
 This is the largest room and will have 15 round tables. This is where most of the non-miniatures gaming will be. We are reserving three tables (AT13, AT14, and AT15) for open gaming and will not schedule any games there.
 
+## Board Room (second floor)
+Will be used as Con HQ and will also host the game library.
+
 ## Ford
 During the day, this will room will be used for panels on Friday, Saturday, and Sunday. At night, it will be used for gaming. On Friday night, it will be combined with [Rankin](#rankin) and [Wheeler](#wheeler) to host Iron GM. For gaming, there will be three round tables. When we have games rated **Mature**, this is one of the rooms where they will be held.
 
@@ -20,3 +23,9 @@ There will be 5 round tables for gaming here along with tables along the perimet
 
 ## Wheeler
 Panels during the day on Friday and Saturday and gaming at other times. Three tables like [Ford](#ford) and [Rankin](#rankin) and Mature gaming in the evenings.
+
+## Hotel Rooms
+- The two rooms closest to the registration desk will be video games
+- The next room will be the Art Show
+- The next room will be for Valor Infinity
+- The last room will be used by Black Shield for unscheduled games
